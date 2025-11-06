@@ -1,0 +1,14 @@
+C:\Users\Niki\Documents\c#\mouse\bin\Debug\net9.0\mouse.exe
+C:\Users\Niki\Documents\c#\mouse\bin\Debug\net9.0\mouse.deps.json
+C:\Users\Niki\Documents\c#\mouse\bin\Debug\net9.0\mouse.runtimeconfig.json
+C:\Users\Niki\Documents\c#\mouse\bin\Debug\net9.0\mouse.dll
+C:\Users\Niki\Documents\c#\mouse\bin\Debug\net9.0\mouse.pdb
+C:\Users\Niki\Documents\c#\mouse\obj\Debug\net9.0\mouse.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Niki\Documents\c#\mouse\obj\Debug\net9.0\mouse.AssemblyInfoInputs.cache
+C:\Users\Niki\Documents\c#\mouse\obj\Debug\net9.0\mouse.AssemblyInfo.cs
+C:\Users\Niki\Documents\c#\mouse\obj\Debug\net9.0\mouse.csproj.CoreCompileInputs.cache
+C:\Users\Niki\Documents\c#\mouse\obj\Debug\net9.0\mouse.dll
+C:\Users\Niki\Documents\c#\mouse\obj\Debug\net9.0\refint\mouse.dll
+C:\Users\Niki\Documents\c#\mouse\obj\Debug\net9.0\mouse.pdb
+C:\Users\Niki\Documents\c#\mouse\obj\Debug\net9.0\mouse.genruntimeconfig.cache
+C:\Users\Niki\Documents\c#\mouse\obj\Debug\net9.0\ref\mouse.dll

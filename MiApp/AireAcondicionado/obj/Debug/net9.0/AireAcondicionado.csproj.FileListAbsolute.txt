@@ -1,0 +1,14 @@
+C:\Users\Niki\Documents\c#\MiApp\AireAcondicionado\bin\Debug\net9.0\AireAcondicionado.exe
+C:\Users\Niki\Documents\c#\MiApp\AireAcondicionado\bin\Debug\net9.0\AireAcondicionado.deps.json
+C:\Users\Niki\Documents\c#\MiApp\AireAcondicionado\bin\Debug\net9.0\AireAcondicionado.runtimeconfig.json
+C:\Users\Niki\Documents\c#\MiApp\AireAcondicionado\bin\Debug\net9.0\AireAcondicionado.dll
+C:\Users\Niki\Documents\c#\MiApp\AireAcondicionado\bin\Debug\net9.0\AireAcondicionado.pdb
+C:\Users\Niki\Documents\c#\MiApp\AireAcondicionado\obj\Debug\net9.0\AireAcondicionado.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Niki\Documents\c#\MiApp\AireAcondicionado\obj\Debug\net9.0\AireAcondicionado.AssemblyInfoInputs.cache
+C:\Users\Niki\Documents\c#\MiApp\AireAcondicionado\obj\Debug\net9.0\AireAcondicionado.AssemblyInfo.cs
+C:\Users\Niki\Documents\c#\MiApp\AireAcondicionado\obj\Debug\net9.0\AireAcondicionado.csproj.CoreCompileInputs.cache
+C:\Users\Niki\Documents\c#\MiApp\AireAcondicionado\obj\Debug\net9.0\AireAcondicionado.dll
+C:\Users\Niki\Documents\c#\MiApp\AireAcondicionado\obj\Debug\net9.0\refint\AireAcondicionado.dll
+C:\Users\Niki\Documents\c#\MiApp\AireAcondicionado\obj\Debug\net9.0\AireAcondicionado.pdb
+C:\Users\Niki\Documents\c#\MiApp\AireAcondicionado\obj\Debug\net9.0\AireAcondicionado.genruntimeconfig.cache
+C:\Users\Niki\Documents\c#\MiApp\AireAcondicionado\obj\Debug\net9.0\ref\AireAcondicionado.dll

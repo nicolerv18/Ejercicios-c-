@@ -1,0 +1,14 @@
+C:\Users\Niki\Documents\c#\tomacorriente\bin\Debug\net9.0\tomacorriente.exe
+C:\Users\Niki\Documents\c#\tomacorriente\bin\Debug\net9.0\tomacorriente.deps.json
+C:\Users\Niki\Documents\c#\tomacorriente\bin\Debug\net9.0\tomacorriente.runtimeconfig.json
+C:\Users\Niki\Documents\c#\tomacorriente\bin\Debug\net9.0\tomacorriente.dll
+C:\Users\Niki\Documents\c#\tomacorriente\bin\Debug\net9.0\tomacorriente.pdb
+C:\Users\Niki\Documents\c#\tomacorriente\obj\Debug\net9.0\tomacorriente.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Niki\Documents\c#\tomacorriente\obj\Debug\net9.0\tomacorriente.AssemblyInfoInputs.cache
+C:\Users\Niki\Documents\c#\tomacorriente\obj\Debug\net9.0\tomacorriente.AssemblyInfo.cs
+C:\Users\Niki\Documents\c#\tomacorriente\obj\Debug\net9.0\tomacorriente.csproj.CoreCompileInputs.cache
+C:\Users\Niki\Documents\c#\tomacorriente\obj\Debug\net9.0\tomacorriente.dll
+C:\Users\Niki\Documents\c#\tomacorriente\obj\Debug\net9.0\refint\tomacorriente.dll
+C:\Users\Niki\Documents\c#\tomacorriente\obj\Debug\net9.0\tomacorriente.pdb
+C:\Users\Niki\Documents\c#\tomacorriente\obj\Debug\net9.0\tomacorriente.genruntimeconfig.cache
+C:\Users\Niki\Documents\c#\tomacorriente\obj\Debug\net9.0\ref\tomacorriente.dll

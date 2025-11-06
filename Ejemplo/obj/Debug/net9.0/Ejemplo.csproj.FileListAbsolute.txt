@@ -1,0 +1,14 @@
+C:\Users\Niki\Documents\c#\Ejemplo\bin\Debug\net9.0\Ejemplo.exe
+C:\Users\Niki\Documents\c#\Ejemplo\bin\Debug\net9.0\Ejemplo.deps.json
+C:\Users\Niki\Documents\c#\Ejemplo\bin\Debug\net9.0\Ejemplo.runtimeconfig.json
+C:\Users\Niki\Documents\c#\Ejemplo\bin\Debug\net9.0\Ejemplo.dll
+C:\Users\Niki\Documents\c#\Ejemplo\bin\Debug\net9.0\Ejemplo.pdb
+C:\Users\Niki\Documents\c#\Ejemplo\obj\Debug\net9.0\Ejemplo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Niki\Documents\c#\Ejemplo\obj\Debug\net9.0\Ejemplo.AssemblyInfoInputs.cache
+C:\Users\Niki\Documents\c#\Ejemplo\obj\Debug\net9.0\Ejemplo.AssemblyInfo.cs
+C:\Users\Niki\Documents\c#\Ejemplo\obj\Debug\net9.0\Ejemplo.csproj.CoreCompileInputs.cache
+C:\Users\Niki\Documents\c#\Ejemplo\obj\Debug\net9.0\Ejemplo.dll
+C:\Users\Niki\Documents\c#\Ejemplo\obj\Debug\net9.0\refint\Ejemplo.dll
+C:\Users\Niki\Documents\c#\Ejemplo\obj\Debug\net9.0\Ejemplo.pdb
+C:\Users\Niki\Documents\c#\Ejemplo\obj\Debug\net9.0\Ejemplo.genruntimeconfig.cache
+C:\Users\Niki\Documents\c#\Ejemplo\obj\Debug\net9.0\ref\Ejemplo.dll

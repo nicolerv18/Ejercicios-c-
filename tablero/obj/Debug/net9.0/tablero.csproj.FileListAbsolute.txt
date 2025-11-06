@@ -1,0 +1,14 @@
+C:\Users\Niki\Documents\c#\tablero\bin\Debug\net9.0\tablero.exe
+C:\Users\Niki\Documents\c#\tablero\bin\Debug\net9.0\tablero.deps.json
+C:\Users\Niki\Documents\c#\tablero\bin\Debug\net9.0\tablero.runtimeconfig.json
+C:\Users\Niki\Documents\c#\tablero\bin\Debug\net9.0\tablero.dll
+C:\Users\Niki\Documents\c#\tablero\bin\Debug\net9.0\tablero.pdb
+C:\Users\Niki\Documents\c#\tablero\obj\Debug\net9.0\tablero.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Niki\Documents\c#\tablero\obj\Debug\net9.0\tablero.AssemblyInfoInputs.cache
+C:\Users\Niki\Documents\c#\tablero\obj\Debug\net9.0\tablero.AssemblyInfo.cs
+C:\Users\Niki\Documents\c#\tablero\obj\Debug\net9.0\tablero.csproj.CoreCompileInputs.cache
+C:\Users\Niki\Documents\c#\tablero\obj\Debug\net9.0\tablero.dll
+C:\Users\Niki\Documents\c#\tablero\obj\Debug\net9.0\refint\tablero.dll
+C:\Users\Niki\Documents\c#\tablero\obj\Debug\net9.0\tablero.pdb
+C:\Users\Niki\Documents\c#\tablero\obj\Debug\net9.0\tablero.genruntimeconfig.cache
+C:\Users\Niki\Documents\c#\tablero\obj\Debug\net9.0\ref\tablero.dll

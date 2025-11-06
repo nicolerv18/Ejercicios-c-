@@ -1,0 +1,14 @@
+C:\Users\Niki\Documents\c#\Aprendiz\bin\Debug\net9.0\Aprendiz.exe
+C:\Users\Niki\Documents\c#\Aprendiz\bin\Debug\net9.0\Aprendiz.deps.json
+C:\Users\Niki\Documents\c#\Aprendiz\bin\Debug\net9.0\Aprendiz.runtimeconfig.json
+C:\Users\Niki\Documents\c#\Aprendiz\bin\Debug\net9.0\Aprendiz.dll
+C:\Users\Niki\Documents\c#\Aprendiz\bin\Debug\net9.0\Aprendiz.pdb
+C:\Users\Niki\Documents\c#\Aprendiz\obj\Debug\net9.0\Aprendiz.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Niki\Documents\c#\Aprendiz\obj\Debug\net9.0\Aprendiz.AssemblyInfoInputs.cache
+C:\Users\Niki\Documents\c#\Aprendiz\obj\Debug\net9.0\Aprendiz.AssemblyInfo.cs
+C:\Users\Niki\Documents\c#\Aprendiz\obj\Debug\net9.0\Aprendiz.csproj.CoreCompileInputs.cache
+C:\Users\Niki\Documents\c#\Aprendiz\obj\Debug\net9.0\Aprendiz.dll
+C:\Users\Niki\Documents\c#\Aprendiz\obj\Debug\net9.0\refint\Aprendiz.dll
+C:\Users\Niki\Documents\c#\Aprendiz\obj\Debug\net9.0\Aprendiz.pdb
+C:\Users\Niki\Documents\c#\Aprendiz\obj\Debug\net9.0\Aprendiz.genruntimeconfig.cache
+C:\Users\Niki\Documents\c#\Aprendiz\obj\Debug\net9.0\ref\Aprendiz.dll

@@ -1,0 +1,14 @@
+C:\Users\Niki\Documents\c#\mesa\bin\Debug\net9.0\mesa.exe
+C:\Users\Niki\Documents\c#\mesa\bin\Debug\net9.0\mesa.deps.json
+C:\Users\Niki\Documents\c#\mesa\bin\Debug\net9.0\mesa.runtimeconfig.json
+C:\Users\Niki\Documents\c#\mesa\bin\Debug\net9.0\mesa.dll
+C:\Users\Niki\Documents\c#\mesa\bin\Debug\net9.0\mesa.pdb
+C:\Users\Niki\Documents\c#\mesa\obj\Debug\net9.0\mesa.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Niki\Documents\c#\mesa\obj\Debug\net9.0\mesa.AssemblyInfoInputs.cache
+C:\Users\Niki\Documents\c#\mesa\obj\Debug\net9.0\mesa.AssemblyInfo.cs
+C:\Users\Niki\Documents\c#\mesa\obj\Debug\net9.0\mesa.csproj.CoreCompileInputs.cache
+C:\Users\Niki\Documents\c#\mesa\obj\Debug\net9.0\mesa.dll
+C:\Users\Niki\Documents\c#\mesa\obj\Debug\net9.0\refint\mesa.dll
+C:\Users\Niki\Documents\c#\mesa\obj\Debug\net9.0\mesa.pdb
+C:\Users\Niki\Documents\c#\mesa\obj\Debug\net9.0\mesa.genruntimeconfig.cache
+C:\Users\Niki\Documents\c#\mesa\obj\Debug\net9.0\ref\mesa.dll

@@ -1,0 +1,14 @@
+C:\Users\Niki\Documents\c#\enchufe\bin\Debug\net9.0\enchufe.exe
+C:\Users\Niki\Documents\c#\enchufe\bin\Debug\net9.0\enchufe.deps.json
+C:\Users\Niki\Documents\c#\enchufe\bin\Debug\net9.0\enchufe.runtimeconfig.json
+C:\Users\Niki\Documents\c#\enchufe\bin\Debug\net9.0\enchufe.dll
+C:\Users\Niki\Documents\c#\enchufe\bin\Debug\net9.0\enchufe.pdb
+C:\Users\Niki\Documents\c#\enchufe\obj\Debug\net9.0\enchufe.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Niki\Documents\c#\enchufe\obj\Debug\net9.0\enchufe.AssemblyInfoInputs.cache
+C:\Users\Niki\Documents\c#\enchufe\obj\Debug\net9.0\enchufe.AssemblyInfo.cs
+C:\Users\Niki\Documents\c#\enchufe\obj\Debug\net9.0\enchufe.csproj.CoreCompileInputs.cache
+C:\Users\Niki\Documents\c#\enchufe\obj\Debug\net9.0\enchufe.dll
+C:\Users\Niki\Documents\c#\enchufe\obj\Debug\net9.0\refint\enchufe.dll
+C:\Users\Niki\Documents\c#\enchufe\obj\Debug\net9.0\enchufe.pdb
+C:\Users\Niki\Documents\c#\enchufe\obj\Debug\net9.0\enchufe.genruntimeconfig.cache
+C:\Users\Niki\Documents\c#\enchufe\obj\Debug\net9.0\ref\enchufe.dll

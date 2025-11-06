@@ -1,0 +1,14 @@
+C:\Users\Niki\Documents\c#\locker\bin\Debug\net9.0\locker.exe
+C:\Users\Niki\Documents\c#\locker\bin\Debug\net9.0\locker.deps.json
+C:\Users\Niki\Documents\c#\locker\bin\Debug\net9.0\locker.runtimeconfig.json
+C:\Users\Niki\Documents\c#\locker\bin\Debug\net9.0\locker.dll
+C:\Users\Niki\Documents\c#\locker\bin\Debug\net9.0\locker.pdb
+C:\Users\Niki\Documents\c#\locker\obj\Debug\net9.0\locker.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Niki\Documents\c#\locker\obj\Debug\net9.0\locker.AssemblyInfoInputs.cache
+C:\Users\Niki\Documents\c#\locker\obj\Debug\net9.0\locker.AssemblyInfo.cs
+C:\Users\Niki\Documents\c#\locker\obj\Debug\net9.0\locker.csproj.CoreCompileInputs.cache
+C:\Users\Niki\Documents\c#\locker\obj\Debug\net9.0\locker.dll
+C:\Users\Niki\Documents\c#\locker\obj\Debug\net9.0\refint\locker.dll
+C:\Users\Niki\Documents\c#\locker\obj\Debug\net9.0\locker.pdb
+C:\Users\Niki\Documents\c#\locker\obj\Debug\net9.0\locker.genruntimeconfig.cache
+C:\Users\Niki\Documents\c#\locker\obj\Debug\net9.0\ref\locker.dll

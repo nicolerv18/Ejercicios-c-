@@ -1,0 +1,14 @@
+C:\Users\Niki\Documents\c#\cargador\bin\Debug\net9.0\cargador.exe
+C:\Users\Niki\Documents\c#\cargador\bin\Debug\net9.0\cargador.deps.json
+C:\Users\Niki\Documents\c#\cargador\bin\Debug\net9.0\cargador.runtimeconfig.json
+C:\Users\Niki\Documents\c#\cargador\bin\Debug\net9.0\cargador.dll
+C:\Users\Niki\Documents\c#\cargador\bin\Debug\net9.0\cargador.pdb
+C:\Users\Niki\Documents\c#\cargador\obj\Debug\net9.0\cargador.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Niki\Documents\c#\cargador\obj\Debug\net9.0\cargador.AssemblyInfoInputs.cache
+C:\Users\Niki\Documents\c#\cargador\obj\Debug\net9.0\cargador.AssemblyInfo.cs
+C:\Users\Niki\Documents\c#\cargador\obj\Debug\net9.0\cargador.csproj.CoreCompileInputs.cache
+C:\Users\Niki\Documents\c#\cargador\obj\Debug\net9.0\cargador.dll
+C:\Users\Niki\Documents\c#\cargador\obj\Debug\net9.0\refint\cargador.dll
+C:\Users\Niki\Documents\c#\cargador\obj\Debug\net9.0\cargador.pdb
+C:\Users\Niki\Documents\c#\cargador\obj\Debug\net9.0\cargador.genruntimeconfig.cache
+C:\Users\Niki\Documents\c#\cargador\obj\Debug\net9.0\ref\cargador.dll

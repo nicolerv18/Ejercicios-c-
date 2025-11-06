@@ -1,0 +1,14 @@
+C:\Users\Niki\Documents\c#\ventana\bin\Debug\net9.0\ventana.exe
+C:\Users\Niki\Documents\c#\ventana\bin\Debug\net9.0\ventana.deps.json
+C:\Users\Niki\Documents\c#\ventana\bin\Debug\net9.0\ventana.runtimeconfig.json
+C:\Users\Niki\Documents\c#\ventana\bin\Debug\net9.0\ventana.dll
+C:\Users\Niki\Documents\c#\ventana\bin\Debug\net9.0\ventana.pdb
+C:\Users\Niki\Documents\c#\ventana\obj\Debug\net9.0\ventana.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Niki\Documents\c#\ventana\obj\Debug\net9.0\ventana.AssemblyInfoInputs.cache
+C:\Users\Niki\Documents\c#\ventana\obj\Debug\net9.0\ventana.AssemblyInfo.cs
+C:\Users\Niki\Documents\c#\ventana\obj\Debug\net9.0\ventana.csproj.CoreCompileInputs.cache
+C:\Users\Niki\Documents\c#\ventana\obj\Debug\net9.0\ventana.dll
+C:\Users\Niki\Documents\c#\ventana\obj\Debug\net9.0\refint\ventana.dll
+C:\Users\Niki\Documents\c#\ventana\obj\Debug\net9.0\ventana.pdb
+C:\Users\Niki\Documents\c#\ventana\obj\Debug\net9.0\ventana.genruntimeconfig.cache
+C:\Users\Niki\Documents\c#\ventana\obj\Debug\net9.0\ref\ventana.dll

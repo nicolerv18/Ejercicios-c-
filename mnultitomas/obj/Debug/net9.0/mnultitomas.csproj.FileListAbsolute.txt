@@ -1,0 +1,14 @@
+C:\Users\Niki\Documents\c#\mnultitomas\bin\Debug\net9.0\mnultitomas.exe
+C:\Users\Niki\Documents\c#\mnultitomas\bin\Debug\net9.0\mnultitomas.deps.json
+C:\Users\Niki\Documents\c#\mnultitomas\bin\Debug\net9.0\mnultitomas.runtimeconfig.json
+C:\Users\Niki\Documents\c#\mnultitomas\bin\Debug\net9.0\mnultitomas.dll
+C:\Users\Niki\Documents\c#\mnultitomas\bin\Debug\net9.0\mnultitomas.pdb
+C:\Users\Niki\Documents\c#\mnultitomas\obj\Debug\net9.0\mnultitomas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Niki\Documents\c#\mnultitomas\obj\Debug\net9.0\mnultitomas.AssemblyInfoInputs.cache
+C:\Users\Niki\Documents\c#\mnultitomas\obj\Debug\net9.0\mnultitomas.AssemblyInfo.cs
+C:\Users\Niki\Documents\c#\mnultitomas\obj\Debug\net9.0\mnultitomas.csproj.CoreCompileInputs.cache
+C:\Users\Niki\Documents\c#\mnultitomas\obj\Debug\net9.0\mnultitomas.dll
+C:\Users\Niki\Documents\c#\mnultitomas\obj\Debug\net9.0\refint\mnultitomas.dll
+C:\Users\Niki\Documents\c#\mnultitomas\obj\Debug\net9.0\mnultitomas.pdb
+C:\Users\Niki\Documents\c#\mnultitomas\obj\Debug\net9.0\mnultitomas.genruntimeconfig.cache
+C:\Users\Niki\Documents\c#\mnultitomas\obj\Debug\net9.0\ref\mnultitomas.dll

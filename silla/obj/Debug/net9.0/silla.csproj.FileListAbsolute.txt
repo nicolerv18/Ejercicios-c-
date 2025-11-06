@@ -1,0 +1,14 @@
+C:\Users\Niki\Documents\c#\silla\bin\Debug\net9.0\silla.exe
+C:\Users\Niki\Documents\c#\silla\bin\Debug\net9.0\silla.deps.json
+C:\Users\Niki\Documents\c#\silla\bin\Debug\net9.0\silla.runtimeconfig.json
+C:\Users\Niki\Documents\c#\silla\bin\Debug\net9.0\silla.dll
+C:\Users\Niki\Documents\c#\silla\bin\Debug\net9.0\silla.pdb
+C:\Users\Niki\Documents\c#\silla\obj\Debug\net9.0\silla.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Niki\Documents\c#\silla\obj\Debug\net9.0\silla.AssemblyInfoInputs.cache
+C:\Users\Niki\Documents\c#\silla\obj\Debug\net9.0\silla.AssemblyInfo.cs
+C:\Users\Niki\Documents\c#\silla\obj\Debug\net9.0\silla.csproj.CoreCompileInputs.cache
+C:\Users\Niki\Documents\c#\silla\obj\Debug\net9.0\silla.dll
+C:\Users\Niki\Documents\c#\silla\obj\Debug\net9.0\refint\silla.dll
+C:\Users\Niki\Documents\c#\silla\obj\Debug\net9.0\silla.pdb
+C:\Users\Niki\Documents\c#\silla\obj\Debug\net9.0\silla.genruntimeconfig.cache
+C:\Users\Niki\Documents\c#\silla\obj\Debug\net9.0\ref\silla.dll

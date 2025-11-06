@@ -1,0 +1,14 @@
+C:\Users\Niki\Documents\c#\cableVideo\bin\Debug\net9.0\cableVideo.exe
+C:\Users\Niki\Documents\c#\cableVideo\bin\Debug\net9.0\cableVideo.deps.json
+C:\Users\Niki\Documents\c#\cableVideo\bin\Debug\net9.0\cableVideo.runtimeconfig.json
+C:\Users\Niki\Documents\c#\cableVideo\bin\Debug\net9.0\cableVideo.dll
+C:\Users\Niki\Documents\c#\cableVideo\bin\Debug\net9.0\cableVideo.pdb
+C:\Users\Niki\Documents\c#\cableVideo\obj\Debug\net9.0\cableVideo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Niki\Documents\c#\cableVideo\obj\Debug\net9.0\cableVideo.AssemblyInfoInputs.cache
+C:\Users\Niki\Documents\c#\cableVideo\obj\Debug\net9.0\cableVideo.AssemblyInfo.cs
+C:\Users\Niki\Documents\c#\cableVideo\obj\Debug\net9.0\cableVideo.csproj.CoreCompileInputs.cache
+C:\Users\Niki\Documents\c#\cableVideo\obj\Debug\net9.0\cableVideo.dll
+C:\Users\Niki\Documents\c#\cableVideo\obj\Debug\net9.0\refint\cableVideo.dll
+C:\Users\Niki\Documents\c#\cableVideo\obj\Debug\net9.0\cableVideo.pdb
+C:\Users\Niki\Documents\c#\cableVideo\obj\Debug\net9.0\cableVideo.genruntimeconfig.cache
+C:\Users\Niki\Documents\c#\cableVideo\obj\Debug\net9.0\ref\cableVideo.dll

@@ -1,0 +1,14 @@
+C:\Users\Niki\Documents\c#\impresora\bin\Debug\net9.0\impresora.exe
+C:\Users\Niki\Documents\c#\impresora\bin\Debug\net9.0\impresora.deps.json
+C:\Users\Niki\Documents\c#\impresora\bin\Debug\net9.0\impresora.runtimeconfig.json
+C:\Users\Niki\Documents\c#\impresora\bin\Debug\net9.0\impresora.dll
+C:\Users\Niki\Documents\c#\impresora\bin\Debug\net9.0\impresora.pdb
+C:\Users\Niki\Documents\c#\impresora\obj\Debug\net9.0\impresora.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Niki\Documents\c#\impresora\obj\Debug\net9.0\impresora.AssemblyInfoInputs.cache
+C:\Users\Niki\Documents\c#\impresora\obj\Debug\net9.0\impresora.AssemblyInfo.cs
+C:\Users\Niki\Documents\c#\impresora\obj\Debug\net9.0\impresora.csproj.CoreCompileInputs.cache
+C:\Users\Niki\Documents\c#\impresora\obj\Debug\net9.0\impresora.dll
+C:\Users\Niki\Documents\c#\impresora\obj\Debug\net9.0\refint\impresora.dll
+C:\Users\Niki\Documents\c#\impresora\obj\Debug\net9.0\impresora.pdb
+C:\Users\Niki\Documents\c#\impresora\obj\Debug\net9.0\impresora.genruntimeconfig.cache
+C:\Users\Niki\Documents\c#\impresora\obj\Debug\net9.0\ref\impresora.dll

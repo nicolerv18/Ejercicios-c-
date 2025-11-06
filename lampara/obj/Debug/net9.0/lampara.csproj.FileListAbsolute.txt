@@ -1,0 +1,14 @@
+C:\Users\Niki\Documents\c#\lampara\bin\Debug\net9.0\lampara.exe
+C:\Users\Niki\Documents\c#\lampara\bin\Debug\net9.0\lampara.deps.json
+C:\Users\Niki\Documents\c#\lampara\bin\Debug\net9.0\lampara.runtimeconfig.json
+C:\Users\Niki\Documents\c#\lampara\bin\Debug\net9.0\lampara.dll
+C:\Users\Niki\Documents\c#\lampara\bin\Debug\net9.0\lampara.pdb
+C:\Users\Niki\Documents\c#\lampara\obj\Debug\net9.0\lampara.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Niki\Documents\c#\lampara\obj\Debug\net9.0\lampara.AssemblyInfoInputs.cache
+C:\Users\Niki\Documents\c#\lampara\obj\Debug\net9.0\lampara.AssemblyInfo.cs
+C:\Users\Niki\Documents\c#\lampara\obj\Debug\net9.0\lampara.csproj.CoreCompileInputs.cache
+C:\Users\Niki\Documents\c#\lampara\obj\Debug\net9.0\lampara.dll
+C:\Users\Niki\Documents\c#\lampara\obj\Debug\net9.0\refint\lampara.dll
+C:\Users\Niki\Documents\c#\lampara\obj\Debug\net9.0\lampara.pdb
+C:\Users\Niki\Documents\c#\lampara\obj\Debug\net9.0\lampara.genruntimeconfig.cache
+C:\Users\Niki\Documents\c#\lampara\obj\Debug\net9.0\ref\lampara.dll

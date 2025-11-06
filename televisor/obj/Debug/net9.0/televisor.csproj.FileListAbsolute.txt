@@ -1,0 +1,14 @@
+C:\Users\Niki\Documents\c#\televisor\bin\Debug\net9.0\televisor.exe
+C:\Users\Niki\Documents\c#\televisor\bin\Debug\net9.0\televisor.deps.json
+C:\Users\Niki\Documents\c#\televisor\bin\Debug\net9.0\televisor.runtimeconfig.json
+C:\Users\Niki\Documents\c#\televisor\bin\Debug\net9.0\televisor.dll
+C:\Users\Niki\Documents\c#\televisor\bin\Debug\net9.0\televisor.pdb
+C:\Users\Niki\Documents\c#\televisor\obj\Debug\net9.0\televisor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Niki\Documents\c#\televisor\obj\Debug\net9.0\televisor.AssemblyInfoInputs.cache
+C:\Users\Niki\Documents\c#\televisor\obj\Debug\net9.0\televisor.AssemblyInfo.cs
+C:\Users\Niki\Documents\c#\televisor\obj\Debug\net9.0\televisor.csproj.CoreCompileInputs.cache
+C:\Users\Niki\Documents\c#\televisor\obj\Debug\net9.0\televisor.dll
+C:\Users\Niki\Documents\c#\televisor\obj\Debug\net9.0\refint\televisor.dll
+C:\Users\Niki\Documents\c#\televisor\obj\Debug\net9.0\televisor.pdb
+C:\Users\Niki\Documents\c#\televisor\obj\Debug\net9.0\televisor.genruntimeconfig.cache
+C:\Users\Niki\Documents\c#\televisor\obj\Debug\net9.0\ref\televisor.dll

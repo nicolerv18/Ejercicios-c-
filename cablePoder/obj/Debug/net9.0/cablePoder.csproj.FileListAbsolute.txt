@@ -1,0 +1,14 @@
+C:\Users\Niki\Documents\c#\cablePoder\bin\Debug\net9.0\cablePoder.exe
+C:\Users\Niki\Documents\c#\cablePoder\bin\Debug\net9.0\cablePoder.deps.json
+C:\Users\Niki\Documents\c#\cablePoder\bin\Debug\net9.0\cablePoder.runtimeconfig.json
+C:\Users\Niki\Documents\c#\cablePoder\bin\Debug\net9.0\cablePoder.dll
+C:\Users\Niki\Documents\c#\cablePoder\bin\Debug\net9.0\cablePoder.pdb
+C:\Users\Niki\Documents\c#\cablePoder\obj\Debug\net9.0\cablePoder.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Niki\Documents\c#\cablePoder\obj\Debug\net9.0\cablePoder.AssemblyInfoInputs.cache
+C:\Users\Niki\Documents\c#\cablePoder\obj\Debug\net9.0\cablePoder.AssemblyInfo.cs
+C:\Users\Niki\Documents\c#\cablePoder\obj\Debug\net9.0\cablePoder.csproj.CoreCompileInputs.cache
+C:\Users\Niki\Documents\c#\cablePoder\obj\Debug\net9.0\cablePoder.dll
+C:\Users\Niki\Documents\c#\cablePoder\obj\Debug\net9.0\refint\cablePoder.dll
+C:\Users\Niki\Documents\c#\cablePoder\obj\Debug\net9.0\cablePoder.pdb
+C:\Users\Niki\Documents\c#\cablePoder\obj\Debug\net9.0\cablePoder.genruntimeconfig.cache
+C:\Users\Niki\Documents\c#\cablePoder\obj\Debug\net9.0\ref\cablePoder.dll

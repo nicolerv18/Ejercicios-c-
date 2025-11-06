@@ -1,0 +1,14 @@
+C:\Users\Niki\Documents\c#\soporte\bin\Debug\net9.0\soporte.exe
+C:\Users\Niki\Documents\c#\soporte\bin\Debug\net9.0\soporte.deps.json
+C:\Users\Niki\Documents\c#\soporte\bin\Debug\net9.0\soporte.runtimeconfig.json
+C:\Users\Niki\Documents\c#\soporte\bin\Debug\net9.0\soporte.dll
+C:\Users\Niki\Documents\c#\soporte\bin\Debug\net9.0\soporte.pdb
+C:\Users\Niki\Documents\c#\soporte\obj\Debug\net9.0\soporte.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Niki\Documents\c#\soporte\obj\Debug\net9.0\soporte.AssemblyInfoInputs.cache
+C:\Users\Niki\Documents\c#\soporte\obj\Debug\net9.0\soporte.AssemblyInfo.cs
+C:\Users\Niki\Documents\c#\soporte\obj\Debug\net9.0\soporte.csproj.CoreCompileInputs.cache
+C:\Users\Niki\Documents\c#\soporte\obj\Debug\net9.0\soporte.dll
+C:\Users\Niki\Documents\c#\soporte\obj\Debug\net9.0\refint\soporte.dll
+C:\Users\Niki\Documents\c#\soporte\obj\Debug\net9.0\soporte.pdb
+C:\Users\Niki\Documents\c#\soporte\obj\Debug\net9.0\soporte.genruntimeconfig.cache
+C:\Users\Niki\Documents\c#\soporte\obj\Debug\net9.0\ref\soporte.dll
